@@ -65,7 +65,7 @@ CREATE TABLE transactions (
   citizen_id      INT NOT NULL,
   type_id         INT NOT NULL,
   status_id       TINYINT NOT NULL,
-  assigned_to     INT NULL,                      ا
+  assigned_to     INT NULL,                      
   submitted_at    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   completed_at    DATETIME NULL,
   CHECK (completed_at IS NULL OR completed_at >= submitted_at),
